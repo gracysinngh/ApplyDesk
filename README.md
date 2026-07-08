@@ -48,21 +48,6 @@ Users can add opportunities, update application statuses, search and filter reco
 | JavaScript | Express.js | Mongoose | bcrypt |
 | CSS | REST API | MongoDB Atlas | Protected Routes |
 
----
-
-## 📸 Screenshots
-
-### Dashboard
-
-<img src="./screenshots/dashboard.png" width="100%" alt="ApplyDesk Dashboard">
-
-### Applications
-
-<img src="./screenshots/applications.png" width="100%" alt="ApplyDesk Applications">
-
-### Profile
-
-<img src="./screenshots/profile.png" width="100%" alt="ApplyDesk Profile">
 
 ---
 
@@ -106,8 +91,6 @@ Create a `.env` file inside the Backend folder:
 
 ```env
 MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret
-PORT=5000
 ```
 
 ### Start the frontend
